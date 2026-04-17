@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="900" cy="200" r="180" fill="#FF9900" opacity="0.08" />
+  <circle cx="300" cy="450" r="120" fill="#FF9900" opacity="0.05" />
+  <text x="100" y="240" font-family="Inter, system-ui, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">Budiman Rahardjo</text>
+  <text x="100" y="310" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="400" fill="#FF9900">AWS Cloud Engineer</text>
+  <text x="100" y="380" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="400" fill="#94a3b8">5+ Years of Cloud Engineering Excellence</text>
+  <line x1="100" y1="420" x2="400" y2="420" stroke="#FF9900" stroke-width="3" opacity="0.6" />
+  <text x="100" y="470" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#64748b">AWS Certified Solutions Architect – Professional</text>
+  <text x="100" y="500" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#64748b">Cloud Migration • Kubernetes • CI/CD Automation</text>
+</svg>
